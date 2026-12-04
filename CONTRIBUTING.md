@@ -36,6 +36,8 @@ To send us a pull request, please:
 5. Send us a pull request, answering any default questions in the pull request interface.
 6. Pay attention to any automated CI failures reported in the pull request, and stay involved in the conversation.
 
+We verify each contribution on a feature branch before it reaches *main*. After you open your pull request against *main*, a maintainer will create a feature branch for it and change your pull request's base branch to that feature branch. We may add fixes on that branch before merging it into *main*.
+
 GitHub provides additional document on [forking a repository](https://help.github.com/articles/fork-a-repo/) and
 [creating a pull request](https://help.github.com/articles/creating-a-pull-request/).
 
